@@ -1,16 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { AppTableList } from './table-list';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  template: `
-    <h1>Welcome to {{ title() }}!</h1>
-
-    <router-outlet />
+  imports: [AppTableList],
+  template: ` <app-table-list /> `,
+  styles: `
+    :host {
+      width: min(90%, 1280px);
+      margin-inline: auto;
+    }
   `,
-  styles: [],
 })
-export class App {
-  protected readonly title = signal('poc-ag-grid-list');
-}
+export class App {}
