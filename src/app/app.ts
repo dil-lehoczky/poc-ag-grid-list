@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
-import { AppTableList } from './table-list';
+import { AppTableList } from './components/table-list';
+import { ChatInputComponent } from './components/chat-input';
 
 @Component({
   selector: 'app-root',
-  imports: [AppTableList],
-  template: ` <app-table-list /> `,
+  imports: [AppTableList, ChatInputComponent],
+  template: ` <app-table-list /> <app-chat-input />`,
   styles: `
     :host {
       width: min(90%, 1280px);
