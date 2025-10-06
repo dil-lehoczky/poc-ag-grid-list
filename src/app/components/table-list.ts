@@ -23,8 +23,8 @@ interface IRow {
   `,
   styles: `
     :host {
-      /* Display: block seems to be the key */
-      display: block;
+      display: grid;
+      gap: 1rem;
       overflow: auto;
       height: 100%;
     }
@@ -32,7 +32,6 @@ interface IRow {
     ag-grid-angular {
       width: 100%;
       height: 320px;
-      flex-shrink: 0;
     }
   `,
 })

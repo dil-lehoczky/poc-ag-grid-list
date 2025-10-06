@@ -12,9 +12,18 @@ import { ChatInputComponent } from './components/chat-input';
   styles: `
     :host {
       display: grid;
-      width: min(90%, 1280px);
-      margin-inline: auto;
+      grid-template-columns: min(90%, 1280px);
+      gap: 2rem;
+      justify-content: center;
       height: 100dvh;
+    }
+
+    app-table-list {
+      margin-top: 1rem;
+    }
+
+    app-chat-input {
+      margin-bottom: 1rem;
     }
   `,
 })
