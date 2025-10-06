@@ -23,12 +23,10 @@ interface IRow {
   `,
   styles: `
     :host {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
+      /* Display: block seems to be the key */
+      display: block;
       overflow: auto;
       height: 100%;
-      align-items: start;
     }
 
     ag-grid-angular {
